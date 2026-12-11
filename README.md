@@ -1,4 +1,4 @@
-# Corg_kgtu
+# kgtu-labs
 
 Code sharing and review repository for the Konya Food and Agriculture University
 digital-design / computer-organization lab projects, 2026-27 Fall.
